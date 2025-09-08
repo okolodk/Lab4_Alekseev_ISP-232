@@ -21,7 +21,7 @@ namespace Lab4_Alekseev_ISP_232
             //}
             //Console.WriteLine(result_points);
             //Задание 3
-            //int n = Convert.ToInt32 (Console.ReadLine());
+            //int n = Convert.ToInt32(Console.ReadLine());
             //int[] arr = new int[n];
             //for (int i = 0; i < arr.Length; i++)
             //{
@@ -43,9 +43,18 @@ namespace Lab4_Alekseev_ISP_232
             //{
             //    if (arr[i] % 2 == 0) { chot_el++; }
             //    else { not_chot_el++; }
-                
+
             //}
             //Console.WriteLine($"{chot_el} четных и {not_chot_el} нечетных.");
+            //Задание 5
+            //int n = Convert.ToInt32(Console.ReadLine());
+            //int[] arr = new int[n];
+            //for (int i = 0; i < arr.Length; i++)
+            //{
+            //    arr[i] = Convert.ToInt32(Console.ReadLine());
+            //}
+            //int min_el = arr.Min();
+            //Console.WriteLine($"{min_el} сукунд.");
         }
     }
 }
