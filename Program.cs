@@ -30,6 +30,22 @@ namespace Lab4_Alekseev_ISP_232
             //int max_el = arr.Max();
             //int index_max_el = Array.IndexOf(arr, max_el);
             //Console.WriteLine(index_max_el);
+            //Задание 4
+            //int n = Convert.ToInt32(Console.ReadLine());
+            //int[] arr = new int[n];
+            //for (int i = 0; i < arr.Length; i++)
+            //{
+            //    arr[i] = Convert.ToInt32(Console.ReadLine());
+            //}
+            //int chot_el = 0;
+            //int not_chot_el = 0;
+            //for (int i = 0; i < arr.Length; i++)
+            //{
+            //    if (arr[i] % 2 == 0) { chot_el++; }
+            //    else { not_chot_el++; }
+                
+            //}
+            //Console.WriteLine($"{chot_el} четных и {not_chot_el} нечетных.");
         }
     }
 }
