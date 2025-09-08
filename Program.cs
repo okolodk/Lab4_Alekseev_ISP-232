@@ -71,6 +71,17 @@ namespace Lab4_Alekseev_ISP_232
 
             //}
             //Console.WriteLine($"{win_count} победы и {loss_count}  поражения.");
+            //Задание 7
+            //int n = Convert.ToInt32(Console.ReadLine());
+            //int[] arr = new int[n];
+            //int sum_points = 0;
+            //for (int i = 0; i < arr.Length; i++)
+            //{
+            //    arr[i] = Convert.ToInt32(Console.ReadLine());
+            //    sum_points += arr[i];
+            //}
+            //double srd_znach = sum_points / n;
+            //Console.WriteLine(srd_znach);
         }
     }
 }
