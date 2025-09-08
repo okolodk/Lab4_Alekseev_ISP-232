@@ -82,6 +82,22 @@ namespace Lab4_Alekseev_ISP_232
             //}
             //double srd_znach = sum_points / n;
             //Console.WriteLine(srd_znach);
+            //Задание 8
+            //int n = Convert.ToInt32(Console.ReadLine());
+            //string[] arr = new string[n];
+            //for (int i = 0; i < arr.Length; i++)
+            //{
+            //    arr[i] = Console.ReadLine();
+            //}
+            
+            //for (int i = 0; i < arr.Length; i++)
+            //{
+            //    if (arr[i] == "Ласточка") { arr[i] = "Кошка"; }
+            //}
+            //for (int i = 0;i < arr.Length; i++)
+            //{
+            //    Console.Write(arr[i] + "; ");
+            //}
         }
     }
 }
