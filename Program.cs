@@ -89,7 +89,7 @@ namespace Lab4_Alekseev_ISP_232
             //{
             //    arr[i] = Console.ReadLine();
             //}
-            
+
             //for (int i = 0; i < arr.Length; i++)
             //{
             //    if (arr[i] == "Ласточка") { arr[i] = "Кошка"; }
@@ -97,6 +97,13 @@ namespace Lab4_Alekseev_ISP_232
             //for (int i = 0;i < arr.Length; i++)
             //{
             //    Console.Write(arr[i] + "; ");
+            //}
+            //Задание 9
+            //string[] name_pers = ["Garrus", "Tali", "Mordin", "Grunt", "Jack"];
+            //string[] rol_pers = ["Лидер команды", "Техник", "Биотик", "Солдат", "Поддержка"];
+            //for (int i = 0; i < name_pers.Length; i++)
+            //{
+            //    Console.WriteLine($"{rol_pers[i]}: {name_pers[i]}");
             //}
         }
     }
