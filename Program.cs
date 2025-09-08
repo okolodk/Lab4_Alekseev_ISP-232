@@ -55,6 +55,22 @@ namespace Lab4_Alekseev_ISP_232
             //}
             //int min_el = arr.Min();
             //Console.WriteLine($"{min_el} сукунд.");
+            //Задание 6
+            //int n = Convert.ToInt32(Console.ReadLine());
+            //string[] arr = new string[n];
+            //for (int i = 0; i < arr.Length; i++)
+            //{
+            //    arr[i] = Console.ReadLine();
+            //}
+            //int win_count = 0;
+            //int loss_count = 0;
+            //for (int i = 0; i < arr.Length; i++)
+            //{
+            //    if (arr[i]  == "win") { win_count++; }
+            //    else { loss_count++; }
+
+            //}
+            //Console.WriteLine($"{win_count} победы и {loss_count}  поражения.");
         }
     }
 }
