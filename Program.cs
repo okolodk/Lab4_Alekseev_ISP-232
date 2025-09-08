@@ -20,6 +20,16 @@ namespace Lab4_Alekseev_ISP_232
             //    result_points += team_points[i];
             //}
             //Console.WriteLine(result_points);
+            //Задание 3
+            //int n = Convert.ToInt32 (Console.ReadLine());
+            //int[] arr = new int[n];
+            //for (int i = 0; i < arr.Length; i++)
+            //{
+            //    arr[i] = Convert.ToInt32(Console.ReadLine());
+            //}
+            //int max_el = arr.Max();
+            //int index_max_el = Array.IndexOf(arr, max_el);
+            //Console.WriteLine(index_max_el);
         }
     }
 }
